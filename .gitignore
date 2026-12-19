@@ -1,0 +1,11 @@
+# Visual Studio / derleme çıktıları (GitHub'a yüklenmez)
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Çalışırken oluşan dosyalar
+Photos/
+*.db-shm
+*.db-wal
